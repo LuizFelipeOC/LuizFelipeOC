@@ -1,74 +1,38 @@
-# 👋 Hi, I'm Luiz Oliveira
+# Hi, I'm Luiz Costa 👋
 
-🎯 **Mobile & Front-end Developer**
-💻 Passionate about building modern, scalable, and user-centered digital experiences.
+### Software Developer | Systems Analyst | Building practical digital solutions
 
----
+I'm a Brazil-based technology professional focused on building reliable, maintainable applications and improving real-world workflows.
 
-## 🚀 About Me
+I enjoy working across the stack, from thoughtful interfaces to well-structured APIs, with an emphasis on clean architecture, developer experience, and long-term maintainability.
 
-**5+ years with Flutter • 2 years with React Native**
-Building scalable apps with focus on performance, architecture, and user experience.
+## 🚀 What I'm working on
 
-I specialize in turning ideas into real products, combining **clean code**, **efficient architecture**, and **intuitive UI/UX**.
+- **Web:** Building applications with **Next.js**, **React**, and **TypeScript**.
+- **Backend:** Exploring **Go**, **Gin**, **Domain-Driven Design (DDD)**, and **modular monoliths**.
+- **Mobile:** Developing with **Flutter** and **BLoC** for predictable state management.
+- **Data & integrations:** Working with **Supabase**, authentication, and third-party APIs.
+- **AI-assisted development:** Improving workflows with coding agents, reusable rules, and project-specific skills.
 
-Currently, I'm expanding my skills with **Swift (native iOS development)** and exploring modern web technologies like **Next.js** and **Vue.js**.
+## 🧭 How I build
 
----
+- Start with the problem, not the framework.
+- Keep domain rules clear and independent from delivery layers.
+- Favor readable code, automated tests, and incremental improvements.
+- Design interfaces around actual user needs.
+- Choose tools based on the project's constraints, not just trends.
 
-## 🧩 Tech Stack
+## 🛠️ Tech interests
 
-### 📱 Mobile Development
+`TypeScript` · `React` · `Next.js` · `Go` · `Gin` · `Flutter` · `BLoC` · `Supabase` · `REST APIs` · `DDD` · `Testing`
 
-* Flutter
-* React Native
-* Swift *(learning)*
+## 🌱 Currently exploring
 
-### 🌐 Front-end Development
+I'm especially interested in building a personal finance and investment platform with a web experience, mobile app, and shared backend services.
 
-* Next.js
-* Vue.js
-* Tailwind CSS
+## 🤝 Let's connect
+I'm always interested in exchanging ideas about software architecture, product development, and building useful tools.
 
-### 🎨 Design & Tools
-
-* Figma
-* Git & GitHub
-
----
-
-## 🧠 What I Do Best
-
-* ✨ Build smooth, scalable, and maintainable mobile applications
-* 🔧 Refactor and improve **legacy codebases**
-* 🎯 Focus on performance and clean architecture
-* 🎨 Design intuitive and polished user interfaces
+* 💼 LinkedIn: [My Linkedin](https://www.linkedin.com/in/luizfelipeoc/)
 
 ---
-
-## 📚 Currently Learning
-
-* Swift & native iOS development
-* Advanced mobile architecture
-* UX/UI and accessibility best practices
-
----
-
-## 📈 Mindset
-
-I believe great software is built with a balance of:
-
-* **Code quality**
-* **Performance**
-* **User experience**
-* **Continuous learning**
-
----
-
-## 📫 Let's Connect
-
-* 💼 LinkedIn: [Meu Linkedin](https://www.linkedin.com/in/luizfelipeoc/)
-
----
-
-⭐️ *Always building, always learning.*
